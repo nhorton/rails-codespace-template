@@ -3,7 +3,7 @@ source "https://rubygems.org"
 ruby "~> 3.4.7"
 
 # Rails framework
-gem "rails", "~> 8.1.1"
+gem "rails", "~> 8.1.2"
 
 # Development and test tools
 group :development, :test do
